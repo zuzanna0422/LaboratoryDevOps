@@ -6,3 +6,4 @@ RUN find ${APP_ROOT} -name ".DS_Store" -delete
 EXPOSE 80
 STOPSIGNAL SIGTERM
 CMD ["nginx", "-g", "daemon off;"]
+
